@@ -11,6 +11,8 @@ https://marketmitra-ai.vercel.app/
 <img width="1603" height="892" alt="image" src="https://github.com/user-attachments/assets/ae0f195d-1a91-4475-97c8-f4bbf84e73d0" />
 <img width="1143" height="837" alt="image" src="https://github.com/user-attachments/assets/2a00e678-9508-4c70-bdd6-7685c2d7c762" />
 <img width="961" height="678" alt="image" src="https://github.com/user-attachments/assets/251deeb2-3835-4d98-8599-e04fb381f377" />
+<img width="1858" height="900" alt="image" src="https://github.com/user-attachments/assets/19932a19-16ad-4215-b27e-eaad8a7fccfd" />
+
 <img width="1332" height="892" alt="image" src="https://github.com/user-attachments/assets/0bef1c52-17f7-4e01-8e19-dfcc16926da3" />
 <img width="1441" height="802" alt="image" src="https://github.com/user-attachments/assets/e3e648bf-cb47-4d4b-878e-7f5846cd8bf6" />
 <img width="1444" height="885" alt="image" src="https://github.com/user-attachments/assets/6f658978-abf9-4883-9c06-29fbc36274ee" />
@@ -20,6 +22,8 @@ https://marketmitra-ai.vercel.app/
 <img width="1405" height="806" alt="image" src="https://github.com/user-attachments/assets/5b0d19da-c4bb-4982-ae4c-04a6d7a328b2" />
 <img width="1427" height="883" alt="image" src="https://github.com/user-attachments/assets/33cb385c-3291-4880-ace7-8dcafa039ae6" />
 <img width="1435" height="887" alt="image" src="https://github.com/user-attachments/assets/fb658c1d-d0df-4274-9349-faf110746044" />
+![WhatsApp Image 2026-04-02 at 5 28 11 PM](https://github.com/user-attachments/assets/41afab5b-d9ab-4ff3-aa78-44742e7991cb)
+
 
 
 ## 🚀 Quick Start
@@ -66,6 +70,7 @@ https://marketmitra-ai.vercel.app/
 - **Frontend:** Next.js 14, React 19, TypeScript
 - **Styling:** Tailwind CSS with custom design system
 - **Animations:** Framer Motion
+- **Backend:** Node.js, firebase
 - **Charts:** Recharts
 - **AI:** Google Gemini 1.5 Flash
 - **Icons:** Lucide React
