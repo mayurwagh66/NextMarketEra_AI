@@ -2,6 +2,26 @@
 
 Zero-Touch Growth Operating System for Indian Small Businesses
 
+## Demo Link
+https://marketmitra-ai.vercel.app/
+
+
+<img width="1568" height="856" alt="image" src="https://github.com/user-attachments/assets/98d72cfd-6462-49d3-a65b-6d9b81d79d70" />
+<img width="1832" height="887" alt="image" src="https://github.com/user-attachments/assets/1d3c1485-4b98-49f7-a242-0c458a6dc2da" />
+<img width="1603" height="892" alt="image" src="https://github.com/user-attachments/assets/ae0f195d-1a91-4475-97c8-f4bbf84e73d0" />
+<img width="1143" height="837" alt="image" src="https://github.com/user-attachments/assets/2a00e678-9508-4c70-bdd6-7685c2d7c762" />
+<img width="961" height="678" alt="image" src="https://github.com/user-attachments/assets/251deeb2-3835-4d98-8599-e04fb381f377" />
+<img width="1332" height="892" alt="image" src="https://github.com/user-attachments/assets/0bef1c52-17f7-4e01-8e19-dfcc16926da3" />
+<img width="1441" height="802" alt="image" src="https://github.com/user-attachments/assets/e3e648bf-cb47-4d4b-878e-7f5846cd8bf6" />
+<img width="1444" height="885" alt="image" src="https://github.com/user-attachments/assets/6f658978-abf9-4883-9c06-29fbc36274ee" />
+<img width="1349" height="832" alt="image" src="https://github.com/user-attachments/assets/cfa050ff-9363-42b9-92a7-2320429ef010" />
+<img width="1428" height="877" alt="image" src="https://github.com/user-attachments/assets/0b0f3098-3395-485e-a37f-8892e0f6b759" />
+<img width="1485" height="873" alt="image" src="https://github.com/user-attachments/assets/3d00bb54-a928-4314-9195-c76f71e06611" />
+<img width="1405" height="806" alt="image" src="https://github.com/user-attachments/assets/5b0d19da-c4bb-4982-ae4c-04a6d7a328b2" />
+<img width="1427" height="883" alt="image" src="https://github.com/user-attachments/assets/33cb385c-3291-4880-ace7-8dcafa039ae6" />
+<img width="1435" height="887" alt="image" src="https://github.com/user-attachments/assets/fb658c1d-d0df-4274-9349-faf110746044" />
+
+
 ## 🚀 Quick Start
 
 1. **Clone and install dependencies:**
