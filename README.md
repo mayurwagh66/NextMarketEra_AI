@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NextMarketEra AI
 
-## Getting Started
+Zero-Touch Growth Operating System for Indian Small Businesses
 
-First, run the development server:
+## 🚀 Quick Start
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+1. **Clone and install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Set up Google Gemini API Key:**
+   - Get your free API key from [Google AI Studio](https://aistudio.google.com/app/apikey)
+   - Create a `.env.local` file in the root directory
+   - Add your API key: `NEXT_PUBLIC_GEMINI_API_KEY=your_actual_api_key_here`
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open [http://localhost:3000](http://localhost:3000)**
+
+## 🎯 Features
+
+- **Smart Business Onboarding** - Multi-step form with progress tracking
+- **AI Business Profile Generator** - Comprehensive business insights with typewriter effects
+- **Weekly Content Planner** - 7-day AI-generated content calendar
+- **AI Caption Generator** - Ready-to-use captions with hashtags and CTAs
+- **Festival & Trend Engine** - India-first festival awareness with countdown timers
+- **Ad Recommendation System** - Budget allocation insights with interactive charts
+- **Performance Analytics Dashboard** - Metrics tracking with AI insights
+- **Daily Action Panel** - Task management with progress tracking
+
+## 🎨 UI Features
+
+- Premium dark theme with glassmorphism effects
+- Floating gradient orbs with smooth animations
+- Magnetic buttons with hover effects
+- Typewriter text animations
+- Responsive design for all devices
+- Sidebar navigation in dashboard
+
+## 🔧 Tech Stack
+
+- **Frontend:** Next.js 14, React 19, TypeScript
+- **Styling:** Tailwind CSS with custom design system
+- **Animations:** Framer Motion
+- **Charts:** Recharts
+- **AI:** Google Gemini 1.5 Flash
+- **Icons:** Lucide React
+
+## 📱 How It Works
+
+1. **Onboarding (2 minutes):** Enter your business details, target audience, goals, and brand tone
+2. **AI Profile Generation:** Get comprehensive business insights automatically
+3. **Dashboard Access:** Navigate through all features using the sidebar menu
+4. **Content Creation:** Generate captions, plan content, and create campaigns
+5. **Analytics:** Track performance and get AI-powered recommendations
+
+## 🌟 India-First Features
+
+- **Festival Awareness:** Diwali, Holi, Navratri, Eid, Christmas, and more
+- **Cultural Context:** Campaigns tailored for Indian festivals and traditions
+- **Local Business Focus:** Designed for Indian small businesses and startups
+- **Regional Insights:** Content strategies that resonate with Indian audiences
+
+## 💰 Value Proposition
+
+- **80% Cost Reduction:** Replace expensive agencies (₹30,000-50,000/month)
+- **Time Savings:** 5-10 hours per week of manual marketing work
+- **Zero-Touch Automation:** Complete workflow automation
+- **Professional Results:** Enterprise-level marketing for small businesses
+
+## 🔐 API Key Setup
+
+### Getting Your Google Gemini API Key
+
+1. Visit [Google AI Studio](https://aistudio.google.com/app/apikey)
+2. Sign in with your Google account
+3. Click "Create API Key"
+4. Copy your API key
+5. Create `.env.local` file in the project root
+6. Add: `NEXT_PUBLIC_GEMINI_API_KEY=your_api_key_here`
+
+### Environment Variables
+
+Create a `.env.local` file:
+
+```env
+NEXT_PUBLIC_GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Note:** The app works without an API key using mock data, but for real AI responses, you'll need to add your Gemini API key.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Vercel (Recommended)
 
-## Learn More
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Add your API key in Vercel environment variables
+4. Deploy!
 
-To learn more about Next.js, take a look at the following resources:
+### Other Platforms
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The app works on any platform that supports Next.js:
+- Netlify
+- Railway
+- Digital Ocean
+- AWS Amplify
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📞 Support
 
-## Deploy on Vercel
+For issues and questions:
+- Check the [Issues](https://github.com/your-repo/issues) page
+- Review the documentation
+- Test with the mock data first (no API key needed)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License - feel free to use this for your projects!
+
+---
+
+**NextMarketEra AI** - Transform your marketing with AI automation 🚀
